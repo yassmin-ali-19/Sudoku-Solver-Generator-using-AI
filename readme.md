@@ -101,4 +101,4 @@ the logger displays:
 
    - Number of singleton assignments
 
-    - Solving time in seconds
+   - Solving time in seconds
