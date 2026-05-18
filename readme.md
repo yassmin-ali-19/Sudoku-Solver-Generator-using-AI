@@ -92,12 +92,13 @@ In *User Input* mode:
    - Logger displays validation messages
 
 ### Algorithm Statistics
-When solving a puzzle, the logger displays:
+When solving a puzzle, 
+the logger displays:
 
-    - Total arcs revised during AC-3
+   - Total arcs revised during AC-3
 
-    - Total values pruned from domains
+   - Total values pruned from domains
 
-    - Number of singleton assignments
+   - Number of singleton assignments
 
     - Solving time in seconds
